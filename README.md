@@ -10,7 +10,7 @@
   <img src="https://i.pinimg.com/736x/fb/32/8b/fb328b87ec2c46deac042e5ce1b702ac.jpg" alt="Descripción de la imagen" width="500">
 </div>
 
-  <img src="https://i.pinimg.com/736x/6b/b8/e1/6bb8e1ee9678a4f21e22838701b3f292.jpg" alt="Descripción de la imagen" width="500">
+<img src="https://i.pinimg.com/736x/6b/b8/e1/6bb8e1ee9678a4f21e22838701b3f292.jpg" alt="Descripción de la imagen" width="500">
 </div>
 
 <div align="center">
