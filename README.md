@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://i.pinimg.com/736x/64/75/21/6475214b33022ae1e7ef717b0f9f70c6.jpg" alt="Descripción de la imagen" width="500">
+</div>
 
-<!--
-**SevvyBunCafe/SevvyBunCafe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://i.pinimg.com/736x/6b/b8/e1/6bb8e1ee9678a4f21e22838701b3f292.jpg" alt="Descripción de la imagen" width="500">
+</div>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://i.pinimg.com/736x/fb/32/8b/fb328b87ec2c46deac042e5ce1b702ac.jpg" alt="Descripción de la imagen" width="500">
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://i.pinimg.com/736x/41/90/ca/4190ca3785c0f486f29fcc9217471a98.jpg" alt="Descripción de la imagen" width="500">
+</div>
+
+<div align="center">
+  <img src="https://i.pinimg.com/736x/d8/2d/1e/d82d1e4756b075c4f56c9a0a3ed26bad.jpg" alt="Descripción de la imagen" width="500">
+</div>
+
+
+
+
+
+
+
