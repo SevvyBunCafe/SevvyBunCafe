@@ -14,10 +14,6 @@
   <img src="https://i.pinimg.com/736x/fb/32/8b/fb328b87ec2c46deac042e5ce1b702ac.jpg" alt="Descripción de la imagen" width="500">
 </div>
 
-<div align="center">
-  <img src="https://i.pinimg.com/736x/d8/2d/1e/d82d1e4756b075c4f56c9a0a3ed26bad.jpg" alt="Descripción de la imagen" width="500">
-</div>
-
 
 
 
