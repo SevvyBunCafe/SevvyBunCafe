@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-<img src="https://i.pinimg.com/736x/8a/8d/4b/8a8d4b040caf089ef77d6299a98a4d14.jpg" alt="Descripción de la imagen" width="500">
+<img src="https://i.pinimg.com/736x/8a/8d/4b/8a8d4b040caf089ef77d6299a98a4d14.jpg" alt="Descripción de la imagen" width="600">
 </div>
 
 <div align="center">
