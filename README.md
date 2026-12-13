@@ -1,3 +1,18 @@
+<div align="left">
+  <table>
+    <tr>
+      <td bgcolor="#dce9eb">
+        <h1> 𝒞𝚞𝚜𝚝𝚘𝚖ₑᵣs (♡ˊ͈ ꒳ ˋ͈) </h1>
+      </td>
+      <td bgcolor="#69b2bd">
+        <img src="https://github-visitor-counter-tau.vercel.app/api?username=SevvyBunCafe&displayMode=miniCounter&miniDisplay=pageviews" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
 <div align="center">
   <img src="https://static1.glowtxt.com/data1/b/3/0/b30d01ed748d806e2402a5d2ddbdf7a35e420b7cda39a3ee5e6b4b0d3255bfef95601890afd80709da39a3ee5e6b4b0d3255bfef95601890afd807094157b456bd72332212eb795c7bc23c5e.gif" alt="Descripción de la imagen" width="300">
 </div>
