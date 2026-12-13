@@ -1,17 +1,18 @@
+
 <div align="left">
-  <table>
+  <table border="0" cellspacing="0" cellpadding="0">
     <tr>
-      <td bgcolor="#dce9eb">
-        <h1> 𝒞𝚞𝚜𝚝𝚘𝚖ₑᵣs (♡ˊ͈ ꒳ ˋ͈) </h1>
+      <td bgcolor="#DCE9EB" style="border-radius: 12px 0 0 12px; padding: 12px 22px;">
+        <font color="#263C45" size="6">
+          <b>𝒞𝚞𝚜𝚝𝚘𝚖ₑᵣs (♡ˊ͈ ꒳ ˋ͈)</b>
+        </font>
       </td>
-      <td bgcolor="#69b2bd">
-        <img src="https://github-visitor-counter-tau.vercel.app/api?username=SevvyBunCafe&displayMode=miniCounter&miniDisplay=pageviews" />
+      <td bgcolor="#69B2BD" style="border-radius: 0 12px 12px 0; padding: 12px 22px;">
+        <img src="https://github-visitor-counter-tau.vercel.app/api?username=SevvyBunCafe&displayMode=miniCounter&miniDisplay=pageviews" alt="Visitor Counter"/>
       </td>
     </tr>
   </table>
 </div>
-
-
 
 <div align="center">
   <img src="https://static1.glowtxt.com/data1/b/3/0/b30d01ed748d806e2402a5d2ddbdf7a35e420b7cda39a3ee5e6b4b0d3255bfef95601890afd80709da39a3ee5e6b4b0d3255bfef95601890afd807094157b456bd72332212eb795c7bc23c5e.gif" alt="Descripción de la imagen" width="300">
